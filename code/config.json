@@ -1,0 +1,76 @@
+{
+  "source_data_authority": "../data, final submitted Source Data workbooks",
+  "paths": {
+    "data": "../data",
+    "source_data": "../data",
+    "outputs": "../outputs"
+  },
+  "outputs": "../outputs; separate from code and inputs",
+  "conditions": [
+    "AO",
+    "SH",
+    "TH"
+  ],
+  "context_articles_current_manuscript": 20,
+  "shuffles": 10,
+  "bootstrap_resamples": 10000,
+  "roi_signflips": 99999,
+  "random_seed": 20261215,
+  "focal_rois": ["self_referential", "mentalizing", "value"],
+  "models": {
+    "qwen25_7b": {
+      "checkpoint": "Qwen/Qwen2.5-7B-Instruct",
+      "layers": [
+        1,
+        28
+      ]
+    },
+    "deepseek_r1_8b": {
+      "checkpoint": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+      "layers": [
+        1,
+        32
+      ]
+    }
+  },
+  "api_models_in_manuscript": [
+    "GPT-5.5",
+    "Claude-Sonnet-4.6",
+    "DeepSeek-R1",
+    "Qwen2.5-72B",
+    "Gemini-Pro",
+    "GLM-4-32B"
+  ],
+  "api_exact_provider_ids_dates_and_generation_settings": "not fully recorded in located final materials; supply exact run settings for API re-execution",
+  "ridge_alphas": [
+    0.01,
+    0.1,
+    1,
+    10,
+    100,
+    1000,
+    10000
+  ],
+  "searchlight": {
+    "radius_mm": 6,
+    "grid_mm": 3,
+    "centers": 34524,
+    "signflips": 9999,
+    "family": "single model raw centers"
+  },
+  "resampling": {
+    "source_data_intervals": "adopted saved endpoints exported unchanged",
+    "optional_recomputed_intervals": "see command --bootstrap; RNG implementation is newly executed and need not produce identical percentile endpoints"
+  },
+  "test_families": {
+    "MIND": 12,
+    "W2R": 32,
+    "Qwen_layer_ANOVA": 6,
+    "DeepSeek_layer_ANOVA": 6,
+    "final_layer": "2 per model and outcome",
+    "ROI_activity_BH": 9,
+    "voxel_weight_BH": 61825,
+    "model_brain_Holm": 6
+  },
+  "scope": "Current protocol metadata plus explicitly archived input folders. Archived inputs are not silently substituted for final author-reviewed Source Data."
+}

@@ -1,0 +1,12 @@
+Below are historical news articles previously shown to a reader with their observed click labels and a target news article.
+Predict whether this reader will click the target article.
+Label definitions:
+0 = this reader would not click the target article.
+1 = this reader would click the target article.
+Rules: Output only a single label, 0 or 1, after the final Label: prefix. Do not output explanations or additional text.
+Historical articles :
+{history_news} (each entry: Title / Abstract / Click label :0 or 1)
+Target news:
+- Title: {title}
+- Abstract: {abstract}
+Label:

@@ -1,0 +1,14 @@
+Below are historical news articles previously shown to a reader and a target news article.
+Predict the willingness of this reader to read the full target article.
+Label definitions:
+1 = very unwilling to read the full article.
+2 = somewhat unwilling to read the full article.
+3 = somewhat willing to read the full article.
+4 = very willing to read the full article.
+Rules: Output only a single label, 1-4, after the final Label: prefix. Do not output explanations or additional text.
+Historical articles :
+{history_news} (each entry: Title / Abstract)
+Target news:
+- Title: {title}
+- Abstract: {abstract}
+Label:

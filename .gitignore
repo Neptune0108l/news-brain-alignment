@@ -1,0 +1,22 @@
+# Generated analysis products
+/outputs/
+/analysis_outputs/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+~$*
+.idea/
+.vscode/
